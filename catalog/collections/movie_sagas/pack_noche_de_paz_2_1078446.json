@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "catalogType": "collection",
+  "id": "movie_1078446_noche_de_paz_2_collection_catalog",
+  "title": "Noche de paz 2",
+  "description": "Noche de paz 2: Trofeo Noche de paz 2 con 500 XP.",
+  "updatedAt": "2026-11-30T11:27:43.499Z",
+  "contentIds": [
+    "movie:899112",
+    "movie:1078446"
+  ],
+  "packs": [
+    {
+      "id": "movie_1078446_noche_de_paz_2_collection",
+      "title": "Noche de paz 2",
+      "description": "Recompensa especial de Noche de paz 2: Trofeo Noche de paz 2 con 500 XP.",
+      "type": "movie_saga",
+      "requiredContentIds": [
+        "movie:899112",
+        "movie:1078446"
+      ],
+      "finalRewardIds": [
+        "movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy"
+      ],
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/trophy.webp",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/background.webp"
+      },
+      "sortOrder": 5,
+      "addedAt": "2026-11-30T11:27:43.499Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy",
+      "type": "trophy",
+      "title": "Trofeo Noche de paz 2",
+      "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "rarity": "legendary",
+      "mediaType": "movie",
+      "tmdbId": 1078446,
+      "xpAmount": 500,
+      "unlockRule": {
+        "type": "saga_completed",
+        "contentIds": [
+          "movie:899112",
+          "movie:1078446"
+        ],
+        "collectionId": "movie_1078446_noche_de_paz_2_collection",
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/trophy.webp",
+        "badge": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/trophy.webp",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/background.webp",
+        "model": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/1078446/trophies/movie_1078446_noche_de_paz_2_noche_de_paz_2_trophy/model-ebfd8b22ff47923b.glb"
+      },
+      "sortOrder": 30,
+      "collectionId": "movie_1078446_noche_de_paz_2_collection",
+      "origin": "Noche de paz 2",
+      "sourceLabel": "Noche de paz 2",
+      "metadata": {
+        "origin": "Noche de paz 2",
+        "sourceLabel": "Noche de paz 2"
+      },
+      "secret": false
+    }
+  ]
+}
