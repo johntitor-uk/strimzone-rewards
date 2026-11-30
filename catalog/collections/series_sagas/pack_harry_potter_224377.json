@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "catalogType": "collection",
+  "id": "series_224377_harry_potter_collection_catalog",
+  "title": "Harry Potter",
+  "description": "Harry Potter: Póster Harry Potter con 100 XP.",
+  "updatedAt": "2026-11-30T10:29:05.919Z",
+  "contentIds": [
+    "series:224377"
+  ],
+  "packs": [
+    {
+      "id": "series_224377_harry_potter_collection",
+      "title": "Harry Potter",
+      "description": "Recompensa especial de Harry Potter: Póster Harry Potter con 100 XP.",
+      "type": "collection",
+      "requiredContentIds": [
+        "series:224377"
+      ],
+      "finalRewardIds": [
+        "series_224377_harry_potter_harry_potter_poster"
+      ],
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/series/224377/posters/series_224377_harry_potter_harry_potter_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/series/224377/posters/series_224377_harry_potter_harry_potter_poster/background.png"
+      },
+      "sortOrder": 5,
+      "addedAt": "2026-11-30T10:29:05.919Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "series_224377_harry_potter_harry_potter_poster",
+      "type": "poster",
+      "title": "Póster Harry Potter",
+      "description": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado.",
+      "rarity": "common",
+      "mediaType": "series",
+      "tmdbId": 224377,
+      "xpAmount": 100,
+      "unlockRule": {
+        "type": "content_completed",
+        "contentId": "series:224377:s1:e1",
+        "targetScope": "episode",
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/series/224377/posters/series_224377_harry_potter_harry_potter_poster/poster.png",
+        "poster": "https://johntitor-uk.github.io/strimzone-rewards/assets/series/224377/posters/series_224377_harry_potter_harry_potter_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/series/224377/posters/series_224377_harry_potter_harry_potter_poster/background.png"
+      },
+      "sortOrder": 30,
+      "collectionId": "series_224377_harry_potter_collection",
+      "origin": "Harry Potter",
+      "sourceLabel": "Harry Potter",
+      "metadata": {
+        "origin": "Harry Potter",
+        "sourceLabel": "Harry Potter"
+      },
+      "secret": false
+    }
+  ]
+}
