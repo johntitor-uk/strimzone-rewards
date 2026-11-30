@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "catalogType": "collection",
+  "id": "movie_899112_noche_de_paz_collection_catalog",
+  "title": "Noche de paz",
+  "description": "Noche de paz: Póster Noche de paz con 100 XP.",
+  "updatedAt": "2026-11-30T11:19:33.871Z",
+  "contentIds": [
+    "movie:899112"
+  ],
+  "packs": [
+    {
+      "id": "movie_899112_noche_de_paz_collection",
+      "title": "Noche de paz",
+      "description": "Recompensa especial de Noche de paz: Póster Noche de paz con 100 XP.",
+      "type": "collection",
+      "requiredContentIds": [
+        "movie:899112"
+      ],
+      "finalRewardIds": [
+        "movie_899112_noche_de_paz_noche_de_paz_poster"
+      ],
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/background.png"
+      },
+      "sortOrder": 5,
+      "addedAt": "2026-11-30T11:19:33.871Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "movie_899112_noche_de_paz_noche_de_paz_poster",
+      "type": "poster",
+      "title": "Póster Noche de paz",
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "rarity": "rare",
+      "mediaType": "movie",
+      "tmdbId": 899112,
+      "xpAmount": 100,
+      "unlockRule": {
+        "type": "watch_progress",
+        "minimumProgress": 0.9,
+        "contentId": "movie:899112",
+        "targetScope": "content",
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/poster.png",
+        "poster": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/background.png"
+      },
+      "sortOrder": 30,
+      "collectionId": "movie_899112_noche_de_paz_collection",
+      "origin": "Noche de paz",
+      "sourceLabel": "Noche de paz",
+      "metadata": {
+        "origin": "Noche de paz",
+        "sourceLabel": "Noche de paz"
+      },
+      "secret": false
+    }
+  ]
+}
