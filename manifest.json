@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T11:57:34.970Z",
+  "updatedAt": "2026-11-30T12:09:03.582Z",
   "catalogs": {
     "movies": {
       "105": [
@@ -14,6 +14,9 @@
       ],
       "603": [
         "catalog/collections/movie_sagas/pack_matrix_603.json"
+      ],
+      "771": [
+        "catalog/collections/movie_sagas/pack_solo_en_casa_771.json"
       ],
       "899112": [
         "catalog/collections/movie_sagas/pack_noche_de_paz_899112.json"
@@ -73,6 +76,9 @@
       ],
       "movie_1078446_noche_de_paz_2_collection": [
         "catalog/collections/movie_sagas/pack_noche_de_paz_2_1078446.json"
+      ],
+      "movie_771_solo_en_casa_collection": [
+        "catalog/collections/movie_sagas/pack_solo_en_casa_771.json"
       ]
     }
   }

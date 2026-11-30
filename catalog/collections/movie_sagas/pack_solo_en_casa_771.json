@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "catalogType": "collection",
+  "id": "movie_771_solo_en_casa_collection_catalog",
+  "title": "Solo en casa",
+  "description": "Solo en casa: Póster Solo en casa con 100 XP.",
+  "updatedAt": "2026-11-30T12:09:00.740Z",
+  "contentIds": [
+    "movie:771"
+  ],
+  "packs": [
+    {
+      "id": "movie_771_solo_en_casa_collection",
+      "title": "Solo en casa",
+      "description": "Recompensa especial de Solo en casa: Póster Solo en casa con 100 XP.",
+      "type": "collection",
+      "requiredContentIds": [
+        "movie:771"
+      ],
+      "finalRewardIds": [
+        "movie_771_solo_en_casa_solo_en_casa_poster"
+      ],
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/771/posters/movie_771_solo_en_casa_solo_en_casa_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/771/posters/movie_771_solo_en_casa_solo_en_casa_poster/background.png"
+      },
+      "sortOrder": 5,
+      "addedAt": "2026-11-30T12:09:00.740Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "movie_771_solo_en_casa_solo_en_casa_poster",
+      "type": "poster",
+      "title": "Póster Solo en casa",
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+      "rarity": "epic",
+      "mediaType": "movie",
+      "tmdbId": 771,
+      "xpAmount": 100,
+      "unlockRule": {
+        "type": "watch_progress",
+        "minimumProgress": 0.9,
+        "contentId": "movie:771",
+        "targetScope": "content",
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/771/posters/movie_771_solo_en_casa_solo_en_casa_poster/poster.png",
+        "poster": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/771/posters/movie_771_solo_en_casa_solo_en_casa_poster/poster.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/771/posters/movie_771_solo_en_casa_solo_en_casa_poster/background.png"
+      },
+      "sortOrder": 30,
+      "collectionId": "movie_771_solo_en_casa_collection",
+      "origin": "Solo en casa",
+      "sourceLabel": "Solo en casa",
+      "metadata": {
+        "origin": "Solo en casa",
+        "sourceLabel": "Solo en casa"
+      },
+      "secret": false
+    }
+  ]
+}
