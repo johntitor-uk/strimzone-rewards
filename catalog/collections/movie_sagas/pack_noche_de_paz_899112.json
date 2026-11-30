@@ -4,7 +4,7 @@
   "id": "movie_899112_noche_de_paz_collection_catalog",
   "title": "Noche de paz",
   "description": "Noche de paz: Póster Noche de paz con 100 XP.",
-  "updatedAt": "2026-11-30T11:19:33.871Z",
+  "updatedAt": "2026-11-30T11:57:35.279Z",
   "contentIds": [
     "movie:899112"
   ],
@@ -18,7 +18,8 @@
         "movie:899112"
       ],
       "finalRewardIds": [
-        "movie_899112_noche_de_paz_noche_de_paz_poster"
+        "movie_899112_noche_de_paz_noche_de_paz_poster",
+        "movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy"
       ],
       "assets": {
         "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/posters/movie_899112_noche_de_paz_noche_de_paz_poster/poster.png",
@@ -57,6 +58,38 @@
       "metadata": {
         "origin": "Noche de paz",
         "sourceLabel": "Noche de paz"
+      },
+      "secret": false
+    },
+    {
+      "id": "movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy",
+      "type": "trophy",
+      "title": "Mega trofeo TMDB 899112",
+      "description": "Recompensa especial por completar LA NOCHE DE PAZ",
+      "rarity": "mythic",
+      "mediaType": "movie",
+      "tmdbId": 899112,
+      "xpAmount": 500,
+      "unlockRule": {
+        "type": "watch_progress",
+        "minimumProgress": 0.9,
+        "contentId": "movie:899112",
+        "targetScope": "content",
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/trophies/movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy/trophy.png",
+        "badge": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/trophies/movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy/trophy.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/trophies/movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy/background.png",
+        "model": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/899112/trophies/movie_899112_tmdb_899112_mega_trofeo_tmdb_899112_trophy/model-31c463854bbdb835.glb"
+      },
+      "sortOrder": 30,
+      "collectionId": "movie_899112_noche_de_paz_collection",
+      "origin": "TMDB 899112",
+      "sourceLabel": "TMDB 899112",
+      "metadata": {
+        "origin": "TMDB 899112",
+        "sourceLabel": "TMDB 899112"
       },
       "secret": false
     }
