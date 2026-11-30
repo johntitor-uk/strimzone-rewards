@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "catalogType": "collection",
+  "id": "movie_772_solo_en_casa_2_perdido_en_nueva_york_collection_catalog",
+  "title": "Solo en casa 2: Perdido en Nueva York",
+  "description": "Solo en casa 2: Perdido en Nueva York: Mega trofeo Solo en casa 2: Perdido en Nueva York con 500 XP.",
+  "updatedAt": "2026-11-30T12:18:50.499Z",
+  "contentIds": [
+    "movie:772",
+    "movie:771"
+  ],
+  "packs": [
+    {
+      "id": "movie_772_solo_en_casa_2_perdido_en_nueva_york_collection",
+      "title": "Solo en casa 2: Perdido en Nueva York",
+      "description": "Recompensa especial de Solo en casa 2: Perdido en Nueva York: Mega trofeo Solo en casa 2: Perdido en Nueva York con 500 XP.",
+      "type": "movie_saga",
+      "requiredContentIds": [
+        "movie:772",
+        "movie:771"
+      ],
+      "finalRewardIds": [
+        "movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy"
+      ],
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/trophy.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/background.png"
+      },
+      "sortOrder": 5,
+      "addedAt": "2026-11-30T12:18:50.499Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy",
+      "type": "mega_trophy",
+      "title": "Mega trofeo Solo en casa 2: Perdido en Nueva York",
+      "description": "Recompensa especial por completar la saga de Solo en casa 2: Perdido en Nueva York.",
+      "rarity": "legendary",
+      "mediaType": "movie",
+      "tmdbId": 772,
+      "xpAmount": 500,
+      "unlockRule": {
+        "type": "saga_completed",
+        "contentIds": [
+          "movie:772",
+          "movie:771"
+        ],
+        "collectionId": "movie_772_solo_en_casa_2_perdido_en_nueva_york_collection",
+        "requiresClaim": true
+      },
+      "assets": {
+        "image": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/trophy.png",
+        "badge": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/trophy.png",
+        "background": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/background.png",
+        "model": "https://johntitor-uk.github.io/strimzone-rewards/assets/movies/772/trophies/movie_772_solo_en_casa_2_perdido_en_nueva_york_solo_en_casa_2_perdido_en_nueva_york_mega_trophy/model-434a821af81ab8fd.glb"
+      },
+      "sortOrder": 30,
+      "collectionId": "movie_772_solo_en_casa_2_perdido_en_nueva_york_collection",
+      "origin": "Solo en casa 2: Perdido en Nueva York",
+      "sourceLabel": "Solo en casa 2: Perdido en Nueva York",
+      "metadata": {
+        "origin": "Solo en casa 2: Perdido en Nueva York",
+        "sourceLabel": "Solo en casa 2: Perdido en Nueva York"
+      },
+      "secret": false
+    }
+  ]
+}

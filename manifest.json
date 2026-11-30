@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T12:09:03.582Z",
+  "updatedAt": "2026-11-30T12:18:53.170Z",
   "catalogs": {
     "movies": {
       "105": [
@@ -17,6 +17,9 @@
       ],
       "771": [
         "catalog/collections/movie_sagas/pack_solo_en_casa_771.json"
+      ],
+      "772": [
+        "catalog/collections/movie_sagas/pack_solo_en_casa_2_perdido_en_nueva_york_772.json"
       ],
       "899112": [
         "catalog/collections/movie_sagas/pack_noche_de_paz_899112.json"
@@ -79,6 +82,9 @@
       ],
       "movie_771_solo_en_casa_collection": [
         "catalog/collections/movie_sagas/pack_solo_en_casa_771.json"
+      ],
+      "movie_772_solo_en_casa_2_perdido_en_nueva_york_collection": [
+        "catalog/collections/movie_sagas/pack_solo_en_casa_2_perdido_en_nueva_york_772.json"
       ]
     }
   }
